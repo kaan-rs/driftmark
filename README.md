@@ -31,7 +31,7 @@ I'm building **Driftmark**, a Rust command-line tool for people moving websites.
 Use a current stable Rust toolchain with Cargo, rustfmt and Clippy.
 
 ```bash
-git clone https://github.com/kaan-rs/driftmark.git
+git clone https://github.com/temrenlab/driftmark.git
 cd driftmark
 cargo run --locked -p driftmark
 cargo fmt --all -- --check
