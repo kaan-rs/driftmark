@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="30" viewBox="0 0 138 30" role="img" aria-label="SEO migrations">
+  <title>SEO migrations</title>
+  <rect x="3" y="3" width="135" height="27" rx="8" fill="#d6f45a"/>
+  <rect width="135" height="27" rx="8" fill="#161b45"/>
+  <rect x="5" y="3.5" width="20" height="20" rx="5" fill="#fff"/>
+  <path fill="#e3464b" d="M8 12h6v2H8z"/>
+  <path fill="#469022" d="M18 10h2v6h-2zM16 12h6v2h-6z"/>
+  <text x="32" y="18" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="12" fill="#fff">SEO migrations</text>
+</svg>

@@ -1,0 +1,10 @@
+/target/
+**/*.rs.bk
+.env
+.env.*
+!.env.example
+/snapshots/
+/reports/
+*.sqlite*
+*.db
+.DS_Store

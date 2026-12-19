@@ -1,0 +1,15 @@
+name: Feature request
+description: Propose a comparison rule or workflow.
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What migration problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Example
+      description: Show synthetic before and after inputs and the expected finding. Include a case that should stay silent.
+    validations:
+      required: true

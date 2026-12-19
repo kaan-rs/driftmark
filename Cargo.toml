@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/driftmark", "crates/driftmark-core"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/kaan-rs/driftmark"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
