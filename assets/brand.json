@@ -1,0 +1,34 @@
+{
+  "name": "Driftmark",
+  "subtitle": "Site migration checks in Rust",
+  "ink": "#182d25",
+  "primary": "#387323",
+  "bright": "#b5f754",
+  "badges": [
+    "Rust",
+    "SEO",
+    "Planning"
+  ],
+  "signal": [
+    6,
+    10,
+    14,
+    22,
+    31,
+    42,
+    28,
+    16,
+    9,
+    4,
+    4,
+    9,
+    16,
+    28,
+    42,
+    31,
+    22,
+    14,
+    10,
+    6
+  ]
+}

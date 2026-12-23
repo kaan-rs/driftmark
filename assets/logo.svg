@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 32 32" role="img" aria-label="Driftmark">
+<rect width="32" height="32" rx="7" fill="#182d25"/>
+<g shape-rendering="crispEdges">
+<path fill="#b5f754" d="M15 3h3v3h4v2h3v3h2v3h2v6h-4v2H7v-2H3v-6h2v-3h2V8h3V6h5z"/>
+<path fill="#182d25" d="M8 12h2v-2h4v2h1v5h-2v1h-3v-1H8zm10 0h2v-2h3v2h2v5h-2v1h-3v-1h-2zM15 18h3v2h-3zM9 22h14v7H9z"/>
+<path fill="#fffbe8" d="M11 12h2v2h-2zm10 0h2v2h-2zM10 22h12v6H10z"/>
+<path fill="#387323" d="M4 17h4v3H6v4H3v-4h1zm20 0h4v3h1v4h-3v-4h-2zM11 24h4v1h-4zm7-1h1v1h2v1h-2v2h-1v-2h-2v-1h2z"/>
+</g></svg>
