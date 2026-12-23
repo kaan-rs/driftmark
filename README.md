@@ -1,54 +1,42 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Welcome to Driftmark. Know what changed. Keep what matters." width="100%">
+  <img src="assets/banner-light.svg" alt="Driftmark · Site migration checks in Rust" width="100%">
 </picture>
 
 <p>
-  <img src="assets/badge-rust.svg" alt="Rust" height="30">
-  <img src="assets/badge-seo.svg" alt="SEO migrations" height="30">
-  <img src="assets/badge-work-in-progress.svg" alt="Work in progress" height="30">
+  <img src="assets/badge-1.svg" alt="Rust" height="30">
+  <img src="assets/badge-2.svg" alt="SEO" height="30">
+  <img src="assets/badge-3.svg" alt="Planning" height="30">
 </p>
 
-<img align="right" src="assets/mascot.png" alt="Driftmark’s little spider holding a page with a minus and a plus" width="144">
+Driftmark is a Rust CLI project for checking what changes when a website moves. The workspace is in planning. Automated comparisons and crawling are still on the [roadmap](ROADMAP.md).
 
-I'm building **Driftmark**, a Rust command-line tool for people moving websites. I want to see exactly which headings, image descriptions and search metadata changed between the old site and the new one.
+## Features
 
-**Planning stage.** The workspace builds and prints a status message. Crawling and comparisons are still on the [roadmap](ROADMAP.md).
+- Run a small CLI that reports the current project status.
+- Inspect two local HTML fixtures with documented differences.
+- Follow a guided Rust exercise for the first comparison rule.
 
-<br clear="right">
+## Installation
 
-## What's inside
+Use stable Rust with Cargo. No API keys or services are required.
 
-| Path | Purpose |
-| --- | --- |
-| [crates/driftmark](crates/driftmark) | The command-line entry point |
-| [crates/driftmark-core](crates/driftmark-core) | Home for the comparison rules |
-| [fixtures](fixtures) | Two versions of one page and the differences to look for |
-| [docs](docs) | Architecture decisions and a first Rust exercise |
-
-## Run it
-
-Use a current stable Rust toolchain with Cargo, rustfmt and Clippy.
-
-```bash
-git clone https://github.com/temrenlab/driftmark.git
+```sh
+git clone https://github.com/kaan-rs/driftmark.git
 cd driftmark
-cargo run --locked -p driftmark
-cargo fmt --all -- --check
-cargo clippy --locked --workspace --all-targets -- -D warnings
-cargo test --locked --workspace
+cargo build --locked --workspace
 ```
 
-No API keys or services are required. Start with the [offline exercise](docs/first-task.md).
+## Usage
 
-## Changes
+```sh
+cargo run --locked -p driftmark
+```
 
-See [CHANGELOG.md](CHANGELOG.md) for dated changes, newest first.
+The command prints a planning notice. Open the [sample pages](fixtures/README.md) to compare headings, metadata and image descriptions by hand.
 
-## Links
+## Documentation
 
-[Architecture](docs/architecture.md) · [Rust learning path](docs/learning-path.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[First exercise](docs/first-task.md) · [Architecture](docs/architecture.md) · [Learning path](docs/learning-path.md) · [Contributing](CONTRIBUTING.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Mascot](assets/mascot.png)
 
-## Say hi
-
-<a href="mailto:kaan@temrenlab.com"><img src="assets/badge-mail.svg" alt="kaan@temrenlab.com" height="30"></a>
+[Repository standard](https://github.com/kaan-rs/kaan-rs/blob/main/docs/repository-standard.md)
